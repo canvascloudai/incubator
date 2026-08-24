@@ -32,6 +32,8 @@ module "backend_dev_service" {
    application_type = "backend"
    
    launch_type = "ec2"
+   container_cpu    = 1024
+   container_memory = 4096
    
    container_port = 8000
    container_image = "${module.people_depot_ecr_backend.repository_url}:dev"
@@ -65,4 +67,3 @@ module "backend_dev_service" {
 
    listener_priority = 100
 } 
-
