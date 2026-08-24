@@ -1,4 +1,3 @@
-
 module "dev_dns_entry" {
    source = "../../modules/dns-entry"
    subdomain = "peopledepot-dev"
